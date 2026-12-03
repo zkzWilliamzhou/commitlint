@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/commitlint",
+  "name": "@zkz-william/commitlint",
   "version": "0.1.0",
   "description": "commitlint - Advanced developer tool",
   "main": "dist/index.js",
